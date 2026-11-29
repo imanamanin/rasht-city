@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "at": "2026-11-29T12:57:49.305Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: مجید مهرگان",
+      "detail": {
+        "slug": "مجید-مهرگان-q31067724",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D8%AC%DB%8C%D8%AF_%D9%85%D9%87%D8%B1%DA%AF%D8%A7%D9%86"
+      }
+    },
+    {
+      "at": "2026-11-29T12:57:49.304Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: هوشنگ نهاوندی",
+      "detail": {
+        "slug": "هوشنگ-نهاوندی-q3141242",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%87%D9%88%D8%B4%D9%86%DA%AF_%D9%86%D9%87%D8%A7%D9%88%D9%86%D8%AF%DB%8C"
+      }
+    },
+    {
+      "at": "2026-11-29T12:57:49.304Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: سوسن مقصودلو",
+      "detail": {
+        "slug": "سوسن-مقصودلو-q31068380",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B3%D9%88%D8%B3%D9%86_%D9%85%D9%82%D8%B5%D9%88%D8%AF%D9%84%D9%88"
+      }
+    },
+    {
+      "at": "2026-11-29T12:57:49.303Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: محمدرضا احمدی سنگری",
+      "detail": {
+        "slug": "محمدرضا-احمدی-سنگری-q97304900",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7_%D8%A7%D8%AD%D9%85%D8%AF%DB%8C_%D8%B3%D9%86%DA%AF%D8%B1%DB%8C"
+      }
+    },
+    {
+      "at": "2026-11-29T12:57:49.302Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: معزالدوله دیلمی",
+      "detail": {
+        "slug": "معزالدوله-دیلمی-q2745237",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D8%B9%D8%B2%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%87_%D8%AF%DB%8C%D9%84%D9%85%DB%8C"
+      }
+    },
+    {
       "at": "2026-11-22T12:17:23.491Z",
       "level": "success",
       "message": "یادبود جدید منتشر شد: عارف محمدوند",
@@ -853,51 +898,6 @@
       "detail": {
         "slug": "شریف-لطفی-q6554108",
         "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B1%DB%8C%D9%81_%D9%84%D8%B7%D9%81%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.713Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: کاوه دیلمی",
-      "detail": {
-        "slug": "کاوه-دیلمی-q56366311",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%DA%A9%D8%A7%D9%88%D9%87_%D8%AF%DB%8C%D9%84%D9%85%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.712Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: قربان محمدپور",
-      "detail": {
-        "slug": "قربان-محمدپور-q17993681",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%82%D8%B1%D8%A8%D8%A7%D9%86_%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.710Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: نادر گلچین",
-      "detail": {
-        "slug": "نادر-گلچین-q5958430",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1_%DA%AF%D9%84%DA%86%DB%8C%D9%86"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.708Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: نیما قویدل",
-      "detail": {
-        "slug": "نیما-قویدل-q7037534",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%85%D8%A7_%D9%82%D9%88%DB%8C%D8%AF%D9%84"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.706Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: معصومه سیحون",
-      "detail": {
-        "slug": "معصومه-سیحون-q5958674",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D8%B9%D8%B5%D9%88%D9%85%D9%87_%D8%B3%DB%8C%D8%AD%D9%88%D9%86"
       }
     }
   ]
