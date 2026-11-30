@@ -1,16 +1,61 @@
 {
-  "updatedAt": "2026-11-30T10:51:32.972Z",
+  "updatedAt": "2026-11-30T23:50:55.763Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
   "errors": [],
   "items": [
     {
-      "id": "9b267a16acca",
-      "title": "اسکیت‌بازان قزوینی در مسابقات فری‌استایل کشور ۶ مقام کسب کردند",
-      "summary": "نمایندگان استان قزوین در مسابقات اسکیت دستجات آزاد فری‌استایل کشور در رشته بتل، با کسب یک مقام نخست، دو مقام دوم و سه مقام سوم در رده‌های سنی مختلف خوش درخشیدند.",
-      "source": "بدون منبع",
-      "url": "https://www.khabaronline.ir/news/2308866/%D8%A7%D8%B3%DA%A9%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D9%86-%D9%82%D8%B2%D9%88%DB%8C%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%81%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D9%84-%DA%A9%D8%B4%D9%88%D8%B1-%DB%B6-%D9%85%D9%82%D8%A7%D9%85-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF",
-      "publishedAt": "2026-11-30T10:49:00.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "id": "3818134c489e",
+      "title": "انهدام باند ۳ نفره سارقان تجهیزات مخابراتی در رشت",
+      "summary": "فرمانده انتظامی رشت از دستگیری اعضای یک باند حرفه‌ای سارقان تجهیزات و کابل‌های مخابراتی و کشف بیش از ۲۰ فقره سرقت در این شهرستان خبر داد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9154176/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D8%AF-%DB%B3-%D9%86%D9%81%D8%B1%D9%87-%D8%B3%D8%A7%D8%B1%D9%82%D8%A7%D9%86-%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
+      "publishedAt": "2026-11-30T20:02:37.000Z",
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
+    },
+    {
+      "id": "a6ae74801072",
+      "title": "تصادف مرگبار در محور آستارا",
+      "summary": "رئیس پلیس راه گیلان از وقوع تصادف مرگبار در محور آستارا به تالش محدوده لیسار خبر داد که بر اثر آن سه نفر در دم جان باختند.",
+      "source": "اردبیل",
+      "url": "https://www.yjc.ir/fa/news/9154162/%D8%AA%D8%B5%D8%A7%D8%AF%D9%81-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84",
+      "publishedAt": "2026-11-30T19:16:36.000Z",
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
+    },
+    {
+      "id": "bf82f622ab7b",
+      "title": "جشن میلاد حضرت فاطمه زهرا (س) در گیلان +تصاویر",
+      "summary": "جشن کوثر به مناسبت میلاد با سعادت بانوی دو عالم حضرت فاطمه زهرا (س) امروز در سراسر گیلان شد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9154103/%D8%AC%D8%B4%D9%86-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%81%D8%A7%D8%B7%D9%85%D9%87-%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1",
+      "publishedAt": "2026-11-30T15:55:25.000Z",
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
+    },
+    {
+      "id": "9f7882fd96a9",
+      "title": "مدارس گیلان فردا و پس فردا غیرحضوری است",
+      "summary": "بنابر اعلام اداره کل آموزش و پرورش گیلان، فعالیت آموزشی تمامی مقاطع تحصیلی استان فردا و پس فردا به صورت غیرحضوری خواهد بود.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9154068/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D9%88-%D9%BE%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "publishedAt": "2026-11-30T13:28:18.000Z",
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
+    },
+    {
+      "id": "70deb4e8ce6b",
+      "title": "نقره داغ حامل سوخت قاچاق در رشت",
+      "summary": "مدیرکل تعزیرات حکومتی گیلان از محکومیت بیش از ۳ میلیارد ریالی فردی در رشت به دلیل نگهداری سوخت قاچاق در منزل مسکونی خبر داد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9154056/%D9%86%D9%82%D8%B1%D9%87-%D8%AF%D8%A7%D8%BA-%D8%AD%D8%A7%D9%85%D9%84-%D8%B3%D9%88%D8%AE%D8%AA-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
+      "publishedAt": "2026-11-30T12:37:13.000Z",
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
+    },
+    {
+      "id": "875d2e1fc7f8",
+      "title": "تشدید فعالیت سامانه بارشی در گیلان",
+      "summary": "اداره کل هواشناسی گیلان هشدار سطح نارنجی برای بارندگی، کاهش دما، وزش باد و بارش برف در مناطق کوهستانی استان طی فردا و پس فردا صادر کرد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9154025/%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4%DB%8C-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-11-30T11:13:13.000Z",
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "baa0b9f012e2",
@@ -19,7 +64,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153993/%D9%85%D9%87%D8%A7%D8%B1-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%AC%D9%86%DA%AF%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%AF%D8%B3%D8%B1",
       "publishedAt": "2026-11-30T10:04:08.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "07111cf112bd",
@@ -28,7 +73,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153924/%D9%88%D9%82%D9%88%D8%B9-%D8%A2%D8%AA%D8%B4%E2%80%8C%D8%B3%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%86%DA%AF%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%B4%DA%A9%D9%88%D8%B1%D8%A7%D8%AA-%D8%B1%D9%88%D8%AF%D8%B3%D8%B1-%D8%AA%D9%84%D8%A7%D8%B4%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D9%87%D8%A7%D8%B1-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
       "publishedAt": "2026-11-30T07:57:26.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "031d8ddd8592",
@@ -37,7 +82,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153898/%D8%AA%D8%AC%D9%84%DB%8C-%D8%A7%D8%AE%D9%84%D8%A7%D9%82-%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF-%DA%AF%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
       "publishedAt": "2026-11-30T07:08:41.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "63e9f4253dc0",
@@ -46,7 +91,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153853/%D8%AB%D8%A8%D8%AA-%D9%88-%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D9%87-%DA%AF%D9%84%D9%87-%D9%85%D8%B1%D8%A7%D9%84%E2%80%8C%D9%87%D8%A7-%D8%AF%D8%B1-%D8%AC%D9%86%DA%AF%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%DB%8C%D8%B1%DA%A9%D8%A7%D9%86%DB%8C-%D9%84%D9%86%DA%AF%D8%B1%D9%88%D8%AF-%D9%81%DB%8C%D9%84%D9%85",
       "publishedAt": "2026-11-30T05:59:52.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "9887be73dc9d",
@@ -55,7 +100,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153781/%D9%BE%D9%88%D8%B4%D8%A7%DA%A9-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D9%BE%D9%88%D8%B4%D8%B4-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%B3%D8%A7%D9%86",
       "publishedAt": "2026-11-29T19:15:02.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "041391b03324",
@@ -64,7 +109,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153776/%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D8%AB%D8%A8%D8%AA-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D9%85%D8%A7%D8%B3%D9%88%D9%84%D9%87-%D8%AA%DB%8C%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF",
       "publishedAt": "2026-11-29T18:35:07.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "6e6ce8a16097",
@@ -73,7 +118,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153730/%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%B4%DA%A9%D8%A7%D8%B1%DA%86%DB%8C-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%DB%B5%DB%B0-%D9%82%D8%B7%D8%B9%D9%87-%D9%BE%D8%B1%D9%86%D8%AF%D9%87-%D8%AA%D8%A7%D9%84%D8%A7%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%A8%D9%86%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
       "publishedAt": "2026-11-29T15:20:23.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "6c103ef52e83",
@@ -82,7 +127,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153727/%D9%85%D8%AF%DB%8C%D8%B1%DA%A9%D9%84-%D8%B1%D8%A7%D9%87%E2%80%8C%D8%A2%D9%87%D9%86-%D8%B4%D9%85%D8%A7%D9%84-%DB%B2-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B1%D8%B3%D9%88%D8%A8-%DA%A9%D8%A7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87%D8%A7%DB%8C-%D8%B1%DB%8C%D9%84%DB%8C-%D8%B4%D8%AF",
       "publishedAt": "2026-11-29T15:07:41.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "84d00fcb2e37",
@@ -91,7 +136,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153687/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%B3%D8%B7%D8%AD-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
       "publishedAt": "2026-11-29T11:50:50.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "ae042fb29a70",
@@ -100,7 +145,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153669/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D9%87%D8%A7%D8%B1%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%88-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A7%D8%B2-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D9%88%D8%AF",
       "publishedAt": "2026-11-29T11:02:24.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "b2dc96b2dc2a",
@@ -109,7 +154,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153570/%DA%A9%D8%B4%D9%81-%DA%AF%D8%A7%D8%B2%D9%88%D8%A6%DB%8C%D9%84-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A7%D8%B4%D8%B1%D9%81%DB%8C%D9%87",
       "publishedAt": "2026-11-29T07:54:52.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "3abb86596e0e",
@@ -118,7 +163,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153535/%D8%A7%D8%B3%DA%A9%D9%84%D9%87-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D8%A8%D9%86%D8%AF%D8%B1-%DA%A9%DB%8C%D8%A7%D8%B4%D9%87%D8%B1-%D8%A7%D8%AD%DB%8C%D8%A7-%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF",
       "publishedAt": "2026-11-29T07:06:30.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "6e4e16dfc5be",
@@ -127,7 +172,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153518/%DA%A9%D8%A7%D8%B4%D8%AA-%D9%86%D9%87%D8%A7%D9%84-%DB%8C%D8%A7%D8%AF%D9%85%D8%A7%D9%86-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA%DA%AF%D8%A7%D9%86-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
       "publishedAt": "2026-11-29T06:42:10.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "38f72f6ebd4f",
@@ -136,61 +181,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9153508/%D8%AA%D9%88%D9%82%D9%81-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AC%D8%A7%D8%AF%D9%87-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%A8%D9%87-%D9%BE%D9%86%D8%A7%D9%87%DA%AF%D8%A7%D9%87-%D8%AD%DB%8C%D8%A7%D8%AA-%D9%88%D8%AD%D8%B4-%D9%84%D9%88%D9%86%D8%AF%D9%88%DB%8C%D9%84",
       "publishedAt": "2026-11-29T06:29:32.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
-    },
-    {
-      "id": "1893b02c1fcb",
-      "title": "اعزام ۹۰ ستایشگر گیلانی به مشهد",
-      "summary": "مدیرکل تبلیغات اسلامی گیلان با اشاره به تغییر محل برگزاری دیدار سالانه مداحان با رهبر انقلاب گفت: امسال ستایشگران اهل‌بیت(ع) پس از سال‌ها دیدار با رهبر شهید انقلاب در بیت رهبری، در حرم مطهر رضوی با آرمان‌های قائد شهید تجدید میثاق می‌کنند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9153379/%D8%A7%D8%B9%D8%B2%D8%A7%D9%85-%DB%B9%DB%B0-%D8%B3%D8%AA%D8%A7%DB%8C%D8%B4%DA%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF",
-      "publishedAt": "2026-11-28T14:53:44.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
-    },
-    {
-      "id": "caf0c29f4576",
-      "title": "ضرورت نهادینه‌سازی فرهنگ نماز در دستگاه‌های اجرایی/نماز باید در عملکرد مدیران متجلی شود",
-      "summary": "استاندار گیلان با تأکید بر ضرورت نهادینه‌سازی فرهنگ نماز در دستگاه‌های اجرایی گفت: اقامه نماز زمانی به معنای تحقق واقعی آموزه‌های دینی است که آثار آن در رفتار، تصمیم‌گیری و عملکرد مدیران و همچنین گره‌گشایی از مشکلات مردم نمایان شود.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9153256/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D9%86%D9%87%D8%A7%D8%AF%DB%8C%D9%86%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D9%86%D9%85%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C%D9%86%D9%85%D8%A7%D8%B2-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%AA%D8%AC%D9%84%DB%8C-%D8%B4%D9%88%D8%AF",
-      "publishedAt": "2026-11-28T12:57:13.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
-    },
-    {
-      "id": "0c1007359f32",
-      "title": "افتتاح نخستین هنرستان تربیت بدنی دخترانه در رشت",
-      "summary": "نخستین هنرستان تربیت بدنی دخترانه شهرستان رشت با عنوان «شجره طیبه»، با حضور فرماندار رشت افتتاح شد و دو سالن ورزشی تجهیزشده این مجموعه با هدف توسعه امکانات آموزشی و ورزشی دختران دانش‌آموز به بهره‌برداری رسید.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9153345/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D9%87%D9%86%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%D8%A8%D8%AF%D9%86%DB%8C-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
-      "publishedAt": "2026-11-28T12:54:56.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
-    },
-    {
-      "id": "a0257e9297a4",
-      "title": "مطالبات بیمه ای بازاریان رشت به زودی پرداخت می شود",
-      "summary": "استاندار گیلان با اشاره به پیگیری‌های انجام‌شده برای پرداخت مطالبات بیمه‌ای بازاریان رشت گفت: با پیگیری‌های صورت‌گرفته، مشکلات مربوط به پرداخت خسارت‌های بیمه‌ای برطرف شده و مطالبات تمامی بازاریان مشمول بیمه، حتی افرادی که بیمه بلوا نداشتند نیز پرداخت خواهد شد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9153190/%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A8%DB%8C%D9%85%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D9%86-%D8%B1%D8%B4%D8%AA-%D8%A8%D9%87-%D8%B2%D9%88%D8%AF%DB%8C-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-      "publishedAt": "2026-11-28T07:42:25.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
-    },
-    {
-      "id": "7780b0076f84",
-      "title": "مدیریت آب درتالاب جوکندان تالش/ میزبانی از پرندگان مهاجر+ فیلم",
-      "summary": "معاون محیط زیست طبیعی و تنوع زیستی گیلان گفت: مشاهده عقاب دریایی دم‌سفید، باکلان کوچک و خروس کولی شمالی در تالاب جوکندان تالش، همزمان با احیای پهنه‌های آبی این تالاب، از بهبود شرایط زیستگاهی و فراهم شدن زمینه حضور پرندگان بومی و مهاجر خبر می‌دهد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9153163/%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A2%D8%A8-%D8%AF%D8%B1%D8%AA%D8%A7%D9%84%D8%A7%D8%A8-%D8%AC%D9%88%DA%A9%D9%86%D8%AF%D8%A7%D9%86-%D8%AA%D8%A7%D9%84%D8%B4-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D9%85%D9%87%D8%A7%D8%AC%D8%B1-%D9%81%DB%8C%D9%84%D9%85",
-      "publishedAt": "2026-11-28T07:06:44.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
-    },
-    {
-      "id": "64a4de9a40a1",
-      "title": "گسترش خدمات جهادی سلامت در مناطق روستایی گیلان",
-      "summary": "با برپایی اردوی جهادی سلامت در املش، ۳۳۵ مورد خدمت پزشکی، بهداشتی و دارویی به روستا نشینان این شهرستان ارائه شد و دارو‌هایی به ارزش تقریبی ۳۲۰ میلیون تومان نیز به‌صورت رایگان در اختیار مراجعه‌کنندگان قرار گرفت.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9153134/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AC%D9%87%D8%A7%D8%AF%DB%8C-%D8%B3%D9%84%D8%A7%D9%85%D8%AA-%D8%AF%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
-      "publishedAt": "2026-11-28T06:24:55.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "a5c6563f039f",
@@ -199,7 +190,7 @@
       "source": "ایرنا",
       "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
       "publishedAt": "2026-11-24T10:42:00.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "01295065e779",
@@ -208,7 +199,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPZDlodmlOZ1RRU21USlVVdEp6bmFLQlFlaVNIakpSNXNZcG1TY2QzTU0yTThsaS0yNWRwYnhlbzlXYURCOGJFZ25vQVVtMUVna0tqNFlncmpfdWpteXNtOUljVzVnLUxDMXQ2VUpvNkdxaGFoT1R2YmdtYWU5aE9mT3hfelY4QVpSeTlRamxpQlNGSlYzUjdxUGk0c1RzRDFJbWxRU3dUV0xwRjVWZk5YZWtHQXFiRk1fLXlUcy1VWXFsUTFEOHVHakpJaXRqQUJYYnJtY1JscldoT1R5alhZTG5TYkVvVFUwOGpKR3pxY3FJYVFuUWtUNDJqdEtFb0xKcFFZV2JEa01XTTJCdGN6LXJZRHRDa2lqdk9oZF9HZ3VTWG5hSGc3ZnhsR29rbE5DQ0NCX2I4MVZYTFJPazFrbjZhUW02WFg4MjlfLXY3YkxsRU5jaVFhVHpESzlGNUZyZXZjaTF3OFJ6OTJKcUNwT0ZOMFJaNlZpeVFGNUk5VjJXYmhPeHYyTEt1QUhxLTBVZnNJVmtRQVdiYXMxQjlIYmZwTHZ0VTFJU2czSnlkTU1vZVo3ajI3eXZB?oc=5",
       "publishedAt": "2026-09-15T03:20:57.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     },
     {
       "id": "0d47ade43eac",
@@ -217,7 +208,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVHN0M081bFJCNWVvakJMeHI2aUFabWlGMXFNOG54QnBYQVRablUxWTJKcXRKQ0lqVEVRRUVzaHloUXVRTXZQNTlMd3VOMWFoWDAwRjdhb2RsRW43ZFd6V0tGX3BlMktvQ2M4VUFXblo?oc=5",
       "publishedAt": "2026-05-21T17:23:02.000Z",
-      "fetchedAt": "2026-11-30T10:51:32.972Z"
+      "fetchedAt": "2026-11-30T23:50:55.763Z"
     }
   ]
 }
