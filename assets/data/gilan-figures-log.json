@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "at": "2026-12-06T12:54:07.853Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: الیاس حضرتی",
+      "detail": {
+        "slug": "الیاس-حضرتی-q5956220",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DB%8C%D8%A7%D8%B3_%D8%AD%D8%B6%D8%B1%D8%AA%DB%8C"
+      }
+    },
+    {
+      "at": "2026-12-06T12:54:07.852Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: حسین سمیعی",
+      "detail": {
+        "slug": "حسین-سمیعی-q5958976",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%AD%D8%B3%DB%8C%D9%86_%D8%B3%D9%85%DB%8C%D8%B9%DB%8C"
+      }
+    },
+    {
+      "at": "2026-12-06T12:54:07.851Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: یاسر اسلام‌دوست",
+      "detail": {
+        "slug": "یاسر-اسلامدوست-q132860076",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%DB%8C%D8%A7%D8%B3%D8%B1_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%E2%80%8C%D8%AF%D9%88%D8%B3%D8%AA"
+      }
+    },
+    {
+      "at": "2026-12-06T12:54:07.851Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: تئودور کایلر یانگ",
+      "detail": {
+        "slug": "تئودور-کایلر-یانگ-q21781653",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%AA%D8%A6%D9%88%D8%AF%D9%88%D8%B1_%DA%A9%D8%A7%DB%8C%D9%84%D8%B1_%DB%8C%D8%A7%D9%86%DA%AF"
+      }
+    },
+    {
+      "at": "2026-12-06T12:54:07.850Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: اکبر دودکار",
+      "detail": {
+        "slug": "اکبر-دودکار-q5952600",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%A7%DA%A9%D8%A8%D8%B1_%D8%AF%D9%88%D8%AF%DA%A9%D8%A7%D8%B1"
+      }
+    },
+    {
       "at": "2026-11-29T12:57:49.305Z",
       "level": "success",
       "message": "یادبود جدید منتشر شد: مجید مهرگان",
@@ -853,51 +898,6 @@
       "detail": {
         "slug": "مهدی-دینورزاده-q2158146",
         "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D8%AF%DB%8C_%D8%AF%DB%8C%D9%86%D9%88%D8%B1%D8%B2%D8%A7%D8%AF%D9%87"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.720Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: میرزا خلیل رفیع",
-      "detail": {
-        "slug": "میرزا-خلیل-رفیع-q5856372",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%DB%8C%D8%B1%D8%B2%D8%A7_%D8%AE%D9%84%DB%8C%D9%84_%D8%B1%D9%81%DB%8C%D8%B9"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.719Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: هادی طباطبایی",
-      "detail": {
-        "slug": "هادی-طباطبایی-q5637850",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%D8%AF%DB%8C_%D8%B7%D8%A8%D8%A7%D8%B7%D8%A8%D8%A7%DB%8C%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.717Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: محمد رضایی‌راد",
-      "detail": {
-        "slug": "محمد-رضاییراد-q17992398",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C_%D8%B1%D8%A7%D8%AF"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.716Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: سید محمد لاهیجانی",
-      "detail": {
-        "slug": "سید-محمد-لاهیجانی-q5691474",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D9%84%D8%A7%D9%87%DB%8C%D8%AC%D8%A7%D9%86%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.715Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: شریف لطفی",
-      "detail": {
-        "slug": "شریف-لطفی-q6554108",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B1%DB%8C%D9%81_%D9%84%D8%B7%D9%81%DB%8C"
       }
     }
   ]
