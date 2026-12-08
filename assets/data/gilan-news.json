@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-08T03:54:27.987Z",
+  "updatedAt": "2026-12-08T15:03:21.531Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
   "errors": [],
   "items": [
+    {
+      "id": "05f0ee661062",
+      "title": "سرقت از طلافروشی در رشت",
+      "summary": "یک مغازه طلافروشی در رشت توسط سارق یا سارقان مورد سرقت قرار گرفت.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156839/%D8%B3%D8%B1%D9%82%D8%AA-%D8%A7%D8%B2-%D8%B7%D9%84%D8%A7%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
+      "publishedAt": "2026-12-08T14:54:16.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
+    {
+      "id": "c2b7a60c630f",
+      "title": "تداوم عملیات جست‌وجوی مفقودین کشتی «مروارید دریا»",
+      "summary": "مدیرعامل جمعیت هلال‌احمر استان گیلان، از استمرار عملیات امداد و نجات برای یافتن مفقودین کشتی مروارید دریا خبر داد و تأکید کرد: بیش از ۱۵۱ ساعت تلاش شبانه‌روزی، تمامی ظرفیت‌های عملیاتی و تجهیزاتی برای پوشش گستره وسیع حادثه به کار گرفته شده است.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156824/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D8%AC%D8%B3%D8%AA%E2%80%8C%D9%88%D8%AC%D9%88%DB%8C-%D9%85%D9%81%D9%82%D9%88%D8%AF%DB%8C%D9%86-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1%DB%8C%D8%A7",
+      "publishedAt": "2026-12-08T13:45:10.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
+    {
+      "id": "0c0697d4b1c5",
+      "title": "کشف ۵۳۰ تن چوب قاچاق در گیلان",
+      "summary": "رئیس پلیس پیشگیری فرماندهی انتظامی گیلان از دستگیری هزار و ۱۶۵ متخلف و کشف حدود ۵۳۰ تن چوب‌آلات قاچاق خبر داد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156778/%DA%A9%D8%B4%D9%81-%DB%B5%DB%B3%DB%B0-%D8%AA%D9%86-%DA%86%D9%88%D8%A8-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-12-08T11:40:19.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
+    {
+      "id": "44231e73d9ec",
+      "title": "واگذاری ۷۲ واحد مسکونی استیجاری به زوج‌های جوان گیلانی",
+      "summary": "با هدف حمایت از زوج‌های جوان و تسهیل دسترسی آنان به مسکن، ۷۲ واحد مسکونی استیجاری در قالب «طرح آشیان»، طی مراسمی با حضور مقامات ارشد استان و در ارتباط تصویری با معاون اول رئیس‌جمهور به متقاضیان واجد گیلان شرایط واگذار شد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156650/%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B7%DB%B2-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D8%B2%D9%88%D8%AC%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%DA%AF%DB%8C%D9%84%D8%A7%D9%86%DB%8C",
+      "publishedAt": "2026-12-08T08:21:12.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
+    {
+      "id": "9ae31ff8d494",
+      "title": "پاکسازی کشتی «مروارید دریا» طی ۴۸ ساعت",
+      "summary": "فرمانده غواصی منطقه چهارم دریایی امام رضا(ع)، با اشاره به آمادگی غواصان برای ادامه عملیات جست‌وجوی مفقودان کشتی «مروارید دریا» گفت: در صورت مساعد بودن شرایط جوی، امکان پاکسازی کشتی طی ۴۸ ساعت وجود دارد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156681/%D9%BE%D8%A7%DA%A9%D8%B3%D8%A7%D8%B2%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1%DB%8C%D8%A7-%D8%B7%DB%8C-%DB%B4%DB%B8-%D8%B3%D8%A7%D8%B9%D8%AA",
+      "publishedAt": "2026-12-08T08:20:24.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
+    {
+      "id": "951675025f18",
+      "title": "۲۴۹ امدادگر هلال‌احمر در سواحل گیلان و مازندران پای کار عملیات کشتی «مروارید دریا» هستند",
+      "summary": "مدیرعامل جمعیت هلال‌احمر گیلان گفت: در هفتمین روز عملیات جست‌وجوی مفقودان کشتی «مروارید دریا»، ۲۴۹ نیروی امدادی هلال‌احمر در قالب ۶۹ تیم عملیاتی با مشارکت نیروهای نظامی، صیادان و جوامع محلی، جست‌وجوی شبانه‌روزی برای یافتن هشت خدمه مفقود این کشتی را در سواحل گیلان و مازندران ادامه می‌دهند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156597/%DB%B2%DB%B4%DB%B9-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DA%AF%D8%B1-%D9%87%D9%84%D8%A7%D9%84%E2%80%8C%D8%A7%D8%AD%D9%85%D8%B1-%D8%AF%D8%B1-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%88-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1%DB%8C%D8%A7-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+      "publishedAt": "2026-12-08T06:04:46.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
+    {
+      "id": "7b6ae5d00e79",
+      "title": "مردم مولفه اصلی قدرت/شکست دشمن در میدان نظامی",
+      "summary": "فرمانده سپاه ناحیه مرکزی رشت گفت: دشمن می‌خواهد با برجسته‌سازی مشکلات اقتصادی و معیشتی، مردم را از آرمان‌های انقلاب جدا کند، اما ملت ایران با هوشیاری و ایستادگی اجازه تحقق این هدف را نخواهد داد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9156570/%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D9%88%D9%84%D9%81%D9%87-%D8%A7%D8%B5%D9%84%DB%8C-%D9%82%D8%AF%D8%B1%D8%AA%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D9%86%D8%B8%D8%A7%D9%85%DB%8C",
+      "publishedAt": "2026-12-08T04:58:54.000Z",
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
+    },
     {
       "id": "6f7ec4d761be",
       "title": "آغاز عملیات ویژه غواصی کشتی مروارید دریا، از بامداد فردا",
@@ -10,7 +73,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156553/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%BA%D9%88%D8%A7%D8%B5%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1%DB%8C%D8%A7-%D8%A7%D8%B2-%D8%A8%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D9%81%D8%B1%D8%AF%D8%A7",
       "publishedAt": "2026-12-07T19:45:44.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "18a4e2bc311a",
@@ -19,7 +82,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156509/%D8%A8%D8%AE%D8%A7%D8%B1%DB%8C-%D8%B1%D9%88%D8%B4%D9%86-%D8%AE%D8%A7%D9%86%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA-%D8%A8%D9%87-%D8%A2%D8%AA%D8%B4-%DA%A9%D8%B4%DB%8C%D8%AF",
       "publishedAt": "2026-12-07T16:51:08.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "6be2fde3720e",
@@ -28,7 +91,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156481/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B2%D9%86-%D9%82%D8%A7%DA%86%D8%A7%D9%82%DA%86%DB%8C-%D9%85%D9%88%D8%A7%D8%AF-%D9%85%D8%AE%D8%AF%D8%B1-%D8%AF%D8%B1-%D9%81%D9%88%D9%85%D9%86",
       "publishedAt": "2026-12-07T15:21:45.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "e65dd915d55a",
@@ -37,7 +100,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156459/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D9%87-%D8%A7%D9%88%D9%84-%D9%88-%D8%AF%D9%88%D9%85-%D9%87%D9%85-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
       "publishedAt": "2026-12-07T14:34:05.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "639dfd3ee69e",
@@ -46,7 +109,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156444/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B4%D8%B1%D9%88%D8%B1-%D8%B3%D8%A7%D8%A8%D9%82%D9%87%E2%80%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D9%82%D8%AF%D8%A7%D9%85-%D8%B3%D8%B1%DB%8C%D8%B9-%D9%BE%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B4%D9%81%D8%AA",
       "publishedAt": "2026-12-07T13:38:45.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "be743efc95ce",
@@ -55,7 +118,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156412/%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
       "publishedAt": "2026-12-07T12:03:21.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "208757cc6d8a",
@@ -64,7 +127,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156399/%DA%A9%D8%B4%D9%81-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1%DB%B6%DB%B0-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D8%B3%D8%A8-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%A7%D9%87%DA%A9%D9%84-%DB%B2-%D9%86%D9%81%D8%B1-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
       "publishedAt": "2026-12-07T11:24:21.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "9a715f2fa771",
@@ -73,7 +136,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156378/%DA%A9%D8%B3%D8%A8-%D9%85%D8%AF%D8%A7%D9%84-%D8%AF%D8%A7%D9%86%D8%B4%E2%80%8C%D8%A2%D9%85%D9%88%D8%B2-%DA%AF%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C-%DA%98%DB%8C%D9%85%D9%86%D8%A7%D8%B2%DB%8C%D8%A7%D8%AF-%DB%B2%DB%B0%DB%B2%DB%B6",
       "publishedAt": "2026-12-07T10:48:42.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "ddb231b39378",
@@ -82,7 +145,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156368/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%DA%A9%D8%A7%D9%81%D9%87-%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%AE%D9%85%D8%A7%D9%85",
       "publishedAt": "2026-12-07T10:28:36.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "15f1e522d197",
@@ -91,7 +154,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156356/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AD%DA%A9%D9%85-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D9%85%D8%AA%D8%B5%D8%B1%D9%81%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D8%B1-%D8%B1%D9%88%D8%AF%D8%AE%D8%A7%D9%86%D9%87-%D8%B3%D9%81%DB%8C%D8%AF%D8%B1%D9%88%D8%AF",
       "publishedAt": "2026-12-07T09:51:01.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "bba86eb42857",
@@ -100,7 +163,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156319/%D8%B9%DB%8C%D8%A7%D8%AF%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%D8%A7%D9%86%DB%8C-%D8%A2%D9%87%D9%86%DA%AF%D8%B3%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
       "publishedAt": "2026-12-07T08:37:08.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "af1a888a40c2",
@@ -109,7 +172,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156275/%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D8%B2-%D8%AD%DB%8C%D8%A7%D8%AA-%D9%88%D8%AD%D8%B4-%D8%AF%D8%B1-%D8%A8%D9%84%D9%86%D8%AF%D8%A7%DB%8C-%D8%A7%D8%B4%DA%A9%D9%88%D8%B1%D8%A7%D8%AA-%D8%B1%D9%88%D8%AF%D8%B3%D8%B1-%D9%81%DB%8C%D9%84%D9%85",
       "publishedAt": "2026-12-07T07:17:23.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "faffa7d3ac68",
@@ -118,70 +181,7 @@
       "source": "باشگاه خبرنگاران جوان · گیلان",
       "url": "https://www.yjc.ir/fa/news/9156249/%D8%A2%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%A7%D9%85%D8%A7%D9%85%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%B5%D8%AF%D9%88%D8%B1-%D8%A7%D8%B3%D9%86%D8%A7%D8%AF-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D9%85%D9%86%D8%A7%D8%B2%D9%84",
       "publishedAt": "2026-12-07T06:45:25.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "abe8c0de9ff9",
-      "title": "کشف پیکر یک‌زن در اسکله شماره ۶ بندرانزلی",
-      "summary": "رئیس جمعیت هلال‌احمر بندرانزلی از کشف پیکر یک زن سالمند در اسکله شماره ۶ مجتمع بندری انزلی خبر داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9156099/%DA%A9%D8%B4%D9%81-%D9%BE%DB%8C%DA%A9%D8%B1-%DB%8C%DA%A9%E2%80%8C%D8%B2%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B3%DA%A9%D9%84%D9%87-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%DB%B6-%D8%A8%D9%86%D8%AF%D8%B1%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
-      "publishedAt": "2026-12-06T14:15:39.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "349e40703645",
-      "title": "دستگیری ۲ متهم به تخریب اموال عمومی حوادث دی ماه پارسال در آستارا",
-      "summary": "دادستان عمومی و انقلاب بندر آستارا از شناسایی و دستگیری ۲ متهم دخیل در حوادث دی‌ماه ۱۴۰۴ این شهرستان خبر داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9156098/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%DB%B2-%D9%85%D8%AA%D9%87%D9%85-%D8%A8%D9%87-%D8%AA%D8%AE%D8%B1%DB%8C%D8%A8-%D8%A7%D9%85%D9%88%D8%A7%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7",
-      "publishedAt": "2026-12-06T14:12:32.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "a60240fc8e0c",
-      "title": "نزاع و درگیری با سلاح سرد در ماسال/ ۷ نفر دستگیر شدند",
-      "summary": "فرمانده انتظامی ماسال از دستگیری ۷ عامل نزاع و درگیری با سلاح سرد در این شهرستان خبر داد و گفت: متهمان علت درگیری را اختلافات شخصی عنوان کردند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9156063/%D9%86%D8%B2%D8%A7%D8%B9-%D9%88-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D8%B3%D8%B1%D8%AF-%D8%AF%D8%B1-%D9%85%D8%A7%D8%B3%D8%A7%D9%84-%DB%B7-%D9%86%D9%81%D8%B1-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
-      "publishedAt": "2026-12-06T12:13:55.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "1db3acaf7b44",
-      "title": "۶ تیم غواصی نیروی دریایی ارتش در جست‌وجوی مفقودان مروارید دریا",
-      "summary": "مدیرکل مدیریت بحران گیلان از حضور ۶ تیم غواصی ارتش در جست‌وجوی مفقودان مروارید دریا خبر داد و گفت: کشتی به صورت واژگون بر بستر دریا قرار دارد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9156013/%DB%B6-%D8%AA%DB%8C%D9%85-%D8%BA%D9%88%D8%A7%D8%B5%DB%8C-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B1%D8%AA%D8%B4-%D8%AF%D8%B1-%D8%AC%D8%B3%D8%AA%E2%80%8C%D9%88%D8%AC%D9%88%DB%8C-%D9%85%D9%81%D9%82%D9%88%D8%AF%D8%A7%D9%86-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1%DB%8C%D8%A7",
-      "publishedAt": "2026-12-06T11:33:31.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "d00062e1a551",
-      "title": "فعالیت مدارس ابتدایی و استثنایی گیلان فردا مجازی است",
-      "summary": "بنا بر اعلام اداره کل آموزش و پرورش گیلان، فعالیت آموزشی مدارس ابتدایی و استثنایی و مهد‌های کودک استان فردا به صورت غیرحضوری است.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9155980/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B3%D8%AA",
-      "publishedAt": "2026-12-06T09:39:20.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "00a20a537fb6",
-      "title": "هشدار نارنجی دریایی از روز سه شنبه در گیلان",
-      "summary": "اداره کل هواشناسی گیلان هشدار سطح نارنجی دریایی برای وزش باد شدید، خیلی شدید و مواج شدن دریا طی روز سه شنبه تا چهارشنبه در این استان صادر کرد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9155928/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
-      "publishedAt": "2026-12-06T08:09:46.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
-    },
-    {
-      "id": "d7f82dc99a03",
-      "title": "ضرورت تربیت نیروی ماهر متناسب با ظرفیت‌های اقتصادی گیلان",
-      "summary": "به گفته استاندار گیلان، آموزش‌های فنی و حرفه‌ای باید متناسب با تقاضای واقعی بازار کار و ظرفیت‌های اقتصادی این استان باشد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9155891/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D9%85%D8%A7%D9%87%D8%B1-%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%A7-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
-      "publishedAt": "2026-12-06T07:00:53.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "a5c6563f039f",
@@ -190,7 +190,7 @@
       "source": "ایرنا",
       "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "01295065e779",
@@ -199,7 +199,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPZDlodmlOZ1RRU21USlVVdEp6bmFLQlFlaVNIakpSNXNZcG1TY2QzTU0yTThsaS0yNWRwYnhlbzlXYURCOGJFZ25vQVVtMUVna0tqNFlncmpfdWpteXNtOUljVzVnLUxDMXQ2VUpvNkdxaGFoT1R2YmdtYWU5aE9mT3hfelY4QVpSeTlRamxpQlNGSlYzUjdxUGk0c1RzRDFJbWxRU3dUV0xwRjVWZk5YZWtHQXFiRk1fLXlUcy1VWXFsUTFEOHVHakpJaXRqQUJYYnJtY1JscldoT1R5alhZTG5TYkVvVFUwOGpKR3pxY3FJYVFuUWtUNDJqdEtFb0xKcFFZV2JEa01XTTJCdGN6LXJZRHRDa2lqdk9oZF9HZ3VTWG5hSGc3ZnhsR29rbE5DQ0NCX2I4MVZYTFJPazFrbjZhUW02WFg4MjlfLXY3YkxsRU5jaVFhVHpESzlGNUZyZXZjaTF3OFJ6OTJKcUNwT0ZOMFJaNlZpeVFGNUk5VjJXYmhPeHYyTEt1QUhxLTBVZnNJVmtRQVdiYXMxQjlIYmZwTHZ0VTFJU2czSnlkTU1vZVo3ajI3eXZB?oc=5",
       "publishedAt": "2026-09-15T03:20:57.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     },
     {
       "id": "0d47ade43eac",
@@ -208,7 +208,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVHN0M081bFJCNWVvakJMeHI2aUFabWlGMXFNOG54QnBYQVRablUxWTJKcXRKQ0lqVEVRRUVzaHloUXVRTXZQNTlMd3VOMWFoWDAwRjdhb2RsRW43ZFd6V0tGX3BlMktvQ2M4VUFXblo?oc=5",
       "publishedAt": "2026-05-21T17:23:02.000Z",
-      "fetchedAt": "2026-12-08T03:54:27.987Z"
+      "fetchedAt": "2026-12-08T15:03:21.531Z"
     }
   ]
 }
