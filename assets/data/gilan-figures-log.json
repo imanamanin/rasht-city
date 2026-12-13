@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "at": "2026-12-13T18:51:36.358Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: بهمن رجبی",
+      "detail": {
+        "slug": "بهمن-رجبی-q5954172",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%A8%D9%87%D9%85%D9%86_%D8%B1%D8%AC%D8%A8%DB%8C"
+      }
+    },
+    {
+      "at": "2026-12-13T18:51:36.357Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: نادر جهانگیری",
+      "detail": {
+        "slug": "نادر-جهانگیری-q5953750",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1_%D8%AC%D9%87%D8%A7%D9%86%DA%AF%DB%8C%D8%B1%DB%8C"
+      }
+    },
+    {
+      "at": "2026-12-13T18:51:36.356Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: حسینعلی لیالستانی",
+      "detail": {
+        "slug": "حسینعلی-لیالستانی-q5714700",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%AD%D8%B3%DB%8C%D9%86%D8%B9%D9%84%DB%8C_%D9%84%DB%8C%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%86%DB%8C"
+      }
+    },
+    {
+      "at": "2026-12-13T18:51:36.353Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: رضا رفیع",
+      "detail": {
+        "slug": "رضا-رفیع-q5953292",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B1%D8%B6%D8%A7_%D8%B1%D9%81%DB%8C%D8%B9"
+      }
+    },
+    {
+      "at": "2026-12-13T18:51:36.352Z",
+      "level": "success",
+      "message": "یادبود جدید منتشر شد: آذر اندامی",
+      "detail": {
+        "slug": "آذر-اندامی-q2875087",
+        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B0%D8%B1_%D8%A7%D9%86%D8%AF%D8%A7%D9%85%DB%8C"
+      }
+    },
+    {
       "at": "2026-12-06T12:54:07.853Z",
       "level": "success",
       "message": "یادبود جدید منتشر شد: الیاس حضرتی",
@@ -853,51 +898,6 @@
       "detail": {
         "slug": "ابراهیم-پورداوود-q3943961",
         "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85_%D9%BE%D9%88%D8%B1%D8%AF%D8%A7%D9%88%D9%88%D8%AF"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.727Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: حمیده خیرآبادی",
-      "detail": {
-        "slug": "حمیده-خیرآبادی-q3113819",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%AD%D9%85%DB%8C%D8%AF%D9%87_%D8%AE%DB%8C%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.725Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: سوسن تسلیمی",
-      "detail": {
-        "slug": "سوسن-تسلیمی-q3183120",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B3%D9%88%D8%B3%D9%86_%D8%AA%D8%B3%D9%84%DB%8C%D9%85%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.724Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: روح‌الله باقری",
-      "detail": {
-        "slug": "روحالله-باقری-q54635712",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D8%B1%D9%88%D8%AD%E2%80%8C%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D8%A7%D9%82%D8%B1%DB%8C"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.723Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: محمد نادری",
-      "detail": {
-        "slug": "محمد-نادری-q16052294",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D9%86%D8%A7%D8%AF%D8%B1%DB%8C_(%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88%DA%A9%D8%A7%D8%B1)"
-      }
-    },
-    {
-      "at": "2026-08-22T15:32:45.722Z",
-      "level": "success",
-      "message": "یادبود جدید منتشر شد: مهدی دینورزاده",
-      "detail": {
-        "slug": "مهدی-دینورزاده-q2158146",
-        "wikipediaFaUrl": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D8%AF%DB%8C_%D8%AF%DB%8C%D9%86%D9%88%D8%B1%D8%B2%D8%A7%D8%AF%D9%87"
       }
     }
   ]
