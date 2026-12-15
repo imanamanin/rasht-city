@@ -1,13 +1,197 @@
 {
-  "updatedAt": "2026-12-14T15:05:39.845Z",
+  "updatedAt": "2026-12-15T12:21:22.256Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
-  "errors": [
-    {
-      "feed": "yjc-gilan",
-      "error": "fetch failed"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "6fc88209f87e",
+      "title": "بازگشت لیگ برتر شنای بانوان پس از ۱۵ سال؛ اصفهان میزبان مرحله نخست مسابقات",
+      "summary": "لیگ برتر شنای بانوان کشور پس از حدود ۱۵ سال وقفه، با حضور چهار تیم و میزبانی اصفهان از مرحله نخست این رقابت‌ها از سر گرفته می‌شود؛ رقابت‌هایی که با حضور دو نماینده از اصفهان، فرصتی تازه برای توسعه شنای بانوان و شناسایی استعدادهای این رشته فراهم می‌کند.",
+      "source": "بدون منبع",
+      "url": "https://www.khabaronline.ir/news/2315074/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%B4%D9%86%D8%A7%DB%8C-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%DB%B1%DB%B5-%D8%B3%D8%A7%D9%84-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D9%85%D8%B1%D8%AD%D9%84%D9%87",
+      "publishedAt": "2026-12-15T11:45:00.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "ab77ab502910",
+      "title": "آغاز به کار نمایشگاه دستاوردهای پژوهش و فناوری گیلان",
+      "summary": "بیست‌وهفتمین نمایشگاه دستاوردهای پژوهش، فناوری و فن‌بازار، با حضور استاندار گیلان، در محل دائمی نمایشگاه بین‌المللی رشت افتتاح شد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158937/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D9%87-%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AF%D8%B3%D8%AA%D8%A7%D9%88%D8%B1%D8%AF%D9%87%D8%A7%DB%8C-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D9%88-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-12-15T09:33:00.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "229a07b61d64",
+      "title": "پژمان جمشیدی سرمربی داماش نشده است",
+      "summary": "باشگاه داماش گیلان در اطلاعیه ای سرمربیگری پژمان جمشیدی در این تیم را شایعه خواند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158878/%D9%BE%DA%98%D9%85%D8%A7%D9%86-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AF%D8%A7%D9%85%D8%A7%D8%B4-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "publishedAt": "2026-12-15T08:03:39.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "3043cbf71245",
+      "title": "مرز آستارا در واپسین روزهای سال میلادی/ خط پرترافیک صادرات زمینی",
+      "summary": "در روزهای پایانی سال میلادی، مرز زمینی آستارا شاهد افزایش تردد کامیون‌های صادراتی است، روندی که از ادامه جریان صادرات زمینی و فعال بودن این گذرگاه مهم مرزی ایران حکایت دارد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158826/%D9%85%D8%B1%D8%B2-%D8%A2%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%88%D8%A7%D9%BE%D8%B3%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-%D9%85%DB%8C%D9%84%D8%A7%D8%AF%DB%8C-%D8%AE%D8%B7-%D9%BE%D8%B1%D8%AA%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%B2%D9%85%DB%8C%D9%86%DB%8C",
+      "publishedAt": "2026-12-15T06:43:59.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "9f86de84a355",
+      "title": "تقویت ارتباط صنعت و کشاورزی در مسیر توسعه اقتصادی گیلان",
+      "summary": "استاندار گیلان با اشاره به ضرورت حمایت از سرمایه‌گذاری و رفع موانع تولید اظهار کرد: استفاده از ظرفیت صنایع پیشرفته در کنار توان تولیدی بخش کشاورزی، می‌تواند زمینه توسعه فعالیت‌های اقتصادی، افزایش ارزش افزوده و ایجاد اشتغال پایدار در استان را فراهم کند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158815/%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D8%B5%D9%86%D8%B9%D8%AA-%D9%88-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-12-15T06:31:57.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "fc62769749cb",
+      "title": "ثبت ۲ مورد مرگ ناشی از هاری در گیلان؛ لزوم عزم همگانی برای پیشگیری",
+      "summary": "جان باختن ۲ گیلانی بر اثر ابتلا به هاری در سال ۱۴۰۵ نشان می‌دهد که این ویروس چقدر به انسان نزدیک است؛ بنابراین باید بر پیشگیری از آن تمرکز کرد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158752/%D8%AB%D8%A8%D8%AA-%DB%B2-%D9%85%D9%88%D8%B1%D8%AF-%D9%85%D8%B1%DA%AF-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2-%D9%87%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%84%D8%B2%D9%88%D9%85-%D8%B9%D8%B2%D9%85-%D9%87%D9%85%DA%AF%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C",
+      "publishedAt": "2026-12-15T04:00:02.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "b87ec91492b6",
+      "title": "اختصاص ۳ هزار و ۵۰۰ میلیارد تومان اعتبار برای توسعه راه‌های گیلان",
+      "summary": "در پی دیدار امروز استاندار گیلان با معاون وزیر راه، ۳ هزار و ۵۰۰ میلیارد تومان اعتبار برای توسعه زیرساخت‌های راه و راهداری استان اختصاص یافت.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158722/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DB%B3-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%B5%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B1%D8%A7%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-12-14T18:08:42.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "b132abc176d2",
+      "title": "۳ سارق حرفه‌ای طلاجات منازل لاهیجان در دام پلیس",
+      "summary": "کارآگاهان پلیس آگاهی طی ۲ عملیات غافلگیرانه ۳ سارق حرفه‌ای طلاجات منازل لاهیجانی‌ها را در مخفیگاهشان شناسایی و دستگیر کردند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158647/%DB%B3-%D8%B3%D8%A7%D8%B1%D9%82-%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%B7%D9%84%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%84%D8%A7%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%85-%D9%BE%D9%84%DB%8C%D8%B3",
+      "publishedAt": "2026-12-14T14:41:50.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "d73c5b9a632f",
+      "title": "کشف پیکر زنی در ساحل سیمبرخاله رضوانشهر/ این پیکر ارتباطی با حادثه کشتی ندارد",
+      "summary": "رئيس جمعیت هلال احمر رضوانشهر گفت: پیکر زنی با هویتی ناشخص در ساحل سیمبرخاله رضوانشهر پیدا شد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158642/%DA%A9%D8%B4%D9%81-%D9%BE%DB%8C%DA%A9%D8%B1-%D8%B2%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%A7%D8%AD%D9%84-%D8%B3%DB%8C%D9%85%D8%A8%D8%B1%D8%AE%D8%A7%D9%84%D9%87-%D8%B1%D8%B6%D9%88%D8%A7%D9%86%D8%B4%D9%87%D8%B1-%D8%A7%DB%8C%D9%86-%D9%BE%DB%8C%DA%A9%D8%B1-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%DB%8C-%D8%A8%D8%A7-%D8%AD%D8%A7%D8%AF%D8%AB%D9%87-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
+      "publishedAt": "2026-12-14T14:16:21.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "68ad38213b2c",
+      "title": "گیلان، میزبان بخش استانی جشنواره سینما حقیقت",
+      "summary": "شهر‌های رشت و انزلی از ۲۷ آذر تا ۳ دی ماه میزبان اکران آثار بیستمین جشنواره بین المللی سینما حقیقت هستند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158625/%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D8%A8%D8%AE%D8%B4-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%AD%D9%82%DB%8C%D9%82%D8%AA",
+      "publishedAt": "2026-12-14T13:01:40.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "1851a99ea90a",
+      "title": "نفوذ تدریجی سامانه سرد و بارشی به گیلان، از امشب",
+      "summary": "بنا بر اعلام اداره کل هواشناسی گیلان، نقشه‌های هواشناسی نشان‌دهنده نفوذ تدریجی جریانات کم و بیش ناپایدار از امشب به منطقه است.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158619/%D9%86%D9%81%D9%88%D8%B0-%D8%AA%D8%AF%D8%B1%DB%8C%D8%AC%DB%8C-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%B3%D8%B1%D8%AF-%D9%88-%D8%A8%D8%A7%D8%B1%D8%B4%DB%8C-%D8%A8%D9%87-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%85%D8%B4%D8%A8",
+      "publishedAt": "2026-12-14T12:39:20.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "2c581b3bf73c",
+      "title": "کشف مواد مخدر از یک عطاری در رشت؛ فروشنده دستگیر شد",
+      "summary": "فرمانده انتظامی رشت از کشف بیش از ۷ هزار قرص غیرمجاز و مواد مخدر از یک عطاری و دستگیری متصدی این واحد صنفی در این شهرستان خبر داد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158608/%DA%A9%D8%B4%D9%81-%D9%85%D9%88%D8%A7%D8%AF-%D9%85%D8%AE%D8%AF%D8%B1-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%B9%D8%B7%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA-%D9%81%D8%B1%D9%88%D8%B4%D9%86%D8%AF%D9%87-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1-%D8%B4%D8%AF",
+      "publishedAt": "2026-12-14T12:13:20.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "e3085af3bf6f",
+      "title": "ضرورت ارتقای ایمنی دریانوردی در دریای خزر",
+      "summary": "معاون وزیرراه در بازدید از محل حادثه کشتی در لنگرگاه بندرانزلی بر ضرورت نوسازی ناوگان حمل‌ونقل و ارتقای ایمنی دریانوردی در دریای خزر تأکید کرد.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158568/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%DB%8C-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%86%D9%88%D8%B1%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C-%D8%AE%D8%B2%D8%B1",
+      "publishedAt": "2026-12-14T11:02:39.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "2b34ed2ef35f",
+      "title": "نام نویسی اعتکاف تا پایان آذر ماه در مساجد گیلان",
+      "summary": "نام نویسی برای شرکت در مراسم معنوی اعتکاف امسال تا پایان آذر ماه به صورت حضوری در ۱۸۴ مسجد استان گیلان انجام می‌شود.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158512/%D9%86%D8%A7%D9%85-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A7%D8%B9%D8%AA%DA%A9%D8%A7%D9%81-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D9%85%D8%A7%D9%87-%D8%AF%D8%B1-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-12-14T08:38:01.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "d4ccea466162",
+      "title": "درخشش دانشجوی دانشگاه گیلان در المپیاد سیاست‌پژوهان",
+      "summary": "امیرحسین تقی‌زاده، دانشجوی روابط بین‌الملل دانشگاه گیلان در جمع برگزیدگان المپیاد ملی سیاست‌پژوهان جوان قرار گرفت.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158475/%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%D8%A7%D8%AF-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA%E2%80%8C%D9%BE%DA%98%D9%88%D9%87%D8%A7%D9%86",
+      "publishedAt": "2026-12-14T07:45:47.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "7e95431baaa2",
+      "title": "تمدید دورکاری مادران شاغل دارای فرزند زیر ۱۲ سال در گیلان",
+      "summary": "بنا بر اعلام استانداری گیلان، دورکاری مادران شاغل دارای فرزند زیر ۱۲ سال این استان تا پایان آذر ماه تمدید شده است.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158431/%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%D8%A7%D8%AF%D8%B1%D8%A7%D9%86-%D8%B4%D8%A7%D8%BA%D9%84-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B2%DB%8C%D8%B1-%DB%B1%DB%B2-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
+      "publishedAt": "2026-12-14T06:35:26.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "43bb5ce936fa",
+      "title": "جلوگیری از برداشت غیرمجاز شن و ماسه رودخانه‌ای در فومن",
+      "summary": "مأموران یگان حفاظت محیط زیست فومن طی بازدید و پایش، از برداشت و خرید و فروش غیرمجاز شن و ماسه رودخانه‌ای در این شهرستان جلوگیری کردند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158415/%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B4%D8%AA-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%B4%D9%86-%D9%88-%D9%85%D8%A7%D8%B3%D9%87-%D8%B1%D9%88%D8%AF%D8%AE%D8%A7%D9%86%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%AF%D8%B1-%D9%81%D9%88%D9%85%D9%86",
+      "publishedAt": "2026-12-14T06:11:10.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "9a6c846ee626",
+      "title": "مهار آتش سوزی شدید ۲ خانه ویلایی در رشت",
+      "summary": "آتش نشانان شهر باران بامداد امروز ضمن مهار آتش سوزی شدید ۲ خانه ویلایی در جاده پیربازار، ۲ حیوان خانگی را نجات دادند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158395/%D9%85%D9%87%D8%A7%D8%B1-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%DB%B2-%D8%AE%D8%A7%D9%86%D9%87-%D9%88%DB%8C%D9%84%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
+      "publishedAt": "2026-12-14T05:44:41.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "6f2f1099375d",
+      "title": "آخرین وضعیت ترخیص خودرو‌های موجود در منطقه آزاد انزلی",
+      "summary": "به گفته سخنگوی سازمان منطقه آزاد انزلی، ترخیص خودرو‌های موجود در پس‌کرانه گمرک و محور‌های منتهی به این منطقه بدون مشکل انجام می‌شود.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158356/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
+      "publishedAt": "2026-12-13T19:50:25.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "e3f3bb6dc03e",
+      "title": "صرفه‌جویی ۱۰ درصدی گاز، مانع خاموشی برق می‌شود",
+      "summary": "استاندار در جلسه شورای اطلاع‌رسانی گیلان گفت: اگر مصرف روزانه گاز در استان ۱۰ درصد کاهش یابد، می‌تواند از خاموشی برق جلوگیری کند.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158341/%D8%B5%D8%B1%D9%81%D9%87%E2%80%8C%D8%AC%D9%88%DB%8C%DB%8C-%DB%B1%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%DA%AF%D8%A7%D8%B2-%D9%85%D8%A7%D9%86%D8%B9-%D8%AE%D8%A7%D9%85%D9%88%D8%B4%DB%8C-%D8%A8%D8%B1%D9%82-%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF",
+      "publishedAt": "2026-12-13T18:06:23.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
+    {
+      "id": "db18302b0f5c",
+      "title": "آیین ملی نکوداشت استاد م. موید برگزار می‌شود",
+      "summary": "مراسم تکریم و نکوداشت استاد محمدحسین مهدوی (م. موید)، شاعر برجسته و نام‌آشنای گیلانی سه شنبه در لاهیجان برگزار می‌شود.",
+      "source": "باشگاه خبرنگاران جوان · گیلان",
+      "url": "https://www.yjc.ir/fa/news/9158336/%D8%A2%DB%8C%DB%8C%D9%86-%D9%85%D9%84%DB%8C-%D9%86%DA%A9%D9%88%D8%AF%D8%A7%D8%B4%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D9%85-%D9%85%D9%88%DB%8C%D8%AF-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF",
+      "publishedAt": "2026-12-13T17:44:03.000Z",
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
+    },
     {
       "id": "bf5d4b9270cf",
       "title": "fars — بهشت در دسترسِ رشت",
@@ -15,7 +199,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOWJvZGRYbUNOOHI3SnFMZnVSWVp0em9Vd0xvNUFKX2Z2RVF6NnZsMC1wUG03VkNkUkZWaUhwVDF3U0F2eEVQSWsyODk2WUE2WkI2dE9vNXo2SWpfc04zRFgtUjhRUkVWUXZYVmQyQUg3a2N4YTMwTjN2b1I0bjg2NjU2T3Jqcy1JNEdiNkFSLWZKR2hHME5lSTh6Y1ZFRFBtZnFuMXZ6X1NmRm1zQ1FGX3pVeWRtX29qdEoxbGV6VGptalYyRjBadlpWbXN1VGhPOHh1QnV3?oc=5",
       "publishedAt": "2026-12-08T04:58:09.000Z",
-      "fetchedAt": "2026-12-14T15:05:39.845Z"
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
     },
     {
       "id": "a5c6563f039f",
@@ -24,7 +208,7 @@
       "source": "ایرنا",
       "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "fetchedAt": "2026-12-14T15:05:39.845Z"
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
     },
     {
       "id": "da5ebfe0ff52",
@@ -33,7 +217,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObzZSTzU2VXgwRXlUbFJpRDBJaWhtckpDZ2VfZWdWM2MtWEctY3F6ZEtKT2JNZ3VLdjF1QXIwX0YtOE9TcGlfNFotMVVnc3NoU21FTnJkV2pCdHJuZEotd1BCVFNYZXdBY2xQTG9Gc0RCNlhYUE94dXVSZkJkdHFwcm9RUHhaZmJvY3N1dmM0dFExbjd1YU9QTi05X3Z0R2k3MWliN21JN2RkYzVYQ0RIeWNBVmEtQzBKYVBWdGJqU2NxVDdtY1ltSUh6ZHlkbFlIVjdDa3VYYno1YlFHSmNTdEwzVUhyS0xtTF8xZTVaWkVFSzVoT0pmSDBIeFJGbGRqbHp4eHB5YUZnWXdjdHF6c25Jbng2WmhFWkpOeGZPX2Y3d1dnek8wczNkWGtnUQ?oc=5",
       "publishedAt": "2026-11-19T14:22:39.000Z",
-      "fetchedAt": "2026-12-14T15:05:39.845Z"
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
     },
     {
       "id": "0d47ade43eac",
@@ -42,7 +226,7 @@
       "source": "خبرگزاری فارس",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVHN0M081bFJCNWVvakJMeHI2aUFabWlGMXFNOG54QnBYQVRablUxWTJKcXRKQ0lqVEVRRUVzaHloUXVRTXZQNTlMd3VOMWFoWDAwRjdhb2RsRW43ZFd6V0tGX3BlMktvQ2M4VUFXblo?oc=5",
       "publishedAt": "2026-05-21T17:23:02.000Z",
-      "fetchedAt": "2026-12-14T15:05:39.845Z"
+      "fetchedAt": "2026-12-15T12:21:22.256Z"
     }
   ]
 }
