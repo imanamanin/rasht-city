@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:14:25.163Z",
+  "updatedAt": "2026-12-16T17:42:24.805Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
   "errors": [
     {
@@ -9,22 +9,13 @@
   ],
   "items": [
     {
-      "id": "3f1286e159bd",
-      "title": "خبر خوش برای ایران؛ حذف کشتی فرنگی از المپیک منتفی شد",
-      "summary": "با وجود گمانه‌زنی‌ها درباره حذف کشتی فرنگی از المپیک ۲۰۳۲، IOC این رشته را در فهرست ۳۸ رشته پیشنهادی بریزبن قرار داد تا نگرانی‌ها درباره حذف آن فعلاً برطرف شود.",
-      "source": "مهر",
-      "url": "https://www.khabaronline.ir/news/2315332/%D8%AE%D8%A8%D8%B1-%D8%AE%D9%88%D8%B4-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AD%D8%B0%D9%81-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C-%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9-%D9%85%D9%86%D8%AA%D9%81%DB%8C-%D8%B4%D8%AF",
-      "publishedAt": "2026-12-16T05:55:25.000Z",
-      "fetchedAt": "2026-12-16T06:14:25.163Z"
-    },
-    {
       "id": "bf5d4b9270cf",
       "title": "fars — بهشت در دسترسِ رشت",
       "summary": "fars | بهشت در دسترسِ رشت &nbsp;&nbsp; Fars News Agency",
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOWJvZGRYbUNOOHI3SnFMZnVSWVp0em9Vd0xvNUFKX2Z2RVF6NnZsMC1wUG03VkNkUkZWaUhwVDF3U0F2eEVQSWsyODk2WUE2WkI2dE9vNXo2SWpfc04zRFgtUjhRUkVWUXZYVmQyQUg3a2N4YTMwTjN2b1I0bjg2NjU2T3Jqcy1JNEdiNkFSLWZKR2hHME5lSTh6Y1ZFRFBtZnFuMXZ6X1NmRm1zQ1FGX3pVeWRtX29qdEoxbGV6VGptalYyRjBadlpWbXN1VGhPOHh1QnV3?oc=5",
       "publishedAt": "2026-12-08T04:58:09.000Z",
-      "fetchedAt": "2026-12-16T06:14:25.163Z"
+      "fetchedAt": "2026-12-16T17:42:24.805Z"
     },
     {
       "id": "a5c6563f039f",
@@ -33,7 +24,7 @@
       "source": "ایرنا",
       "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "fetchedAt": "2026-12-16T06:14:25.163Z"
+      "fetchedAt": "2026-12-16T17:42:24.805Z"
     },
     {
       "id": "da5ebfe0ff52",
@@ -42,7 +33,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObzZSTzU2VXgwRXlUbFJpRDBJaWhtckpDZ2VfZWdWM2MtWEctY3F6ZEtKT2JNZ3VLdjF1QXIwX0YtOE9TcGlfNFotMVVnc3NoU21FTnJkV2pCdHJuZEotd1BCVFNYZXdBY2xQTG9Gc0RCNlhYUE94dXVSZkJkdHFwcm9RUHhaZmJvY3N1dmM0dFExbjd1YU9QTi05X3Z0R2k3MWliN21JN2RkYzVYQ0RIeWNBVmEtQzBKYVBWdGJqU2NxVDdtY1ltSUh6ZHlkbFlIVjdDa3VYYno1YlFHSmNTdEwzVUhyS0xtTF8xZTVaWkVFSzVoT0pmSDBIeFJGbGRqbHp4eHB5YUZnWXdjdHF6c25Jbng2WmhFWkpOeGZPX2Y3d1dnek8wczNkWGtnUQ?oc=5",
       "publishedAt": "2026-11-19T14:22:39.000Z",
-      "fetchedAt": "2026-12-16T06:14:25.163Z"
+      "fetchedAt": "2026-12-16T17:42:24.805Z"
     },
     {
       "id": "0d47ade43eac",
@@ -51,7 +42,7 @@
       "source": "خبرگزاری فارس",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVHN0M081bFJCNWVvakJMeHI2aUFabWlGMXFNOG54QnBYQVRablUxWTJKcXRKQ0lqVEVRRUVzaHloUXVRTXZQNTlMd3VOMWFoWDAwRjdhb2RsRW43ZFd6V0tGX3BlMktvQ2M4VUFXblo?oc=5",
       "publishedAt": "2026-05-21T17:23:02.000Z",
-      "fetchedAt": "2026-12-16T06:14:25.163Z"
+      "fetchedAt": "2026-12-16T17:42:24.805Z"
     }
   ]
 }
