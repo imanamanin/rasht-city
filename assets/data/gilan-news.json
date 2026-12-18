@@ -1,201 +1,21 @@
 {
-  "updatedAt": "2026-12-18T07:35:02.922Z",
+  "updatedAt": "2026-12-18T14:33:27.649Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
   "errors": [
     {
-      "feed": "google-site-fars",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=site:farsnews.ir+%DA%AF%DB%8C%D9%84%D8%A7%D9%86%20OR%20%D8%B1%D8%B4%D8%AA&hl=fa&gl=IR&ceid=IR:fa"
+      "feed": "yjc-gilan",
+      "error": "fetch failed"
     }
   ],
   "items": [
     {
-      "id": "9ea233dbea0a",
-      "title": "«سروستان»؛ آیین پاسداشت چهره‌های شاخص و پیشکسوت فرهنگ و هنر برگزار می شود",
-      "summary": "آیین «سروستان» با هدف پاسداشت سال‌ها تلاش، آفرینش و نقش‌آفرینی چهره‌های شاخص و پیشکسوت فرهنگ و هنر کشور و اهدای نشان درجه یک هنری به جمعی از هنرمندان برجسته در رشته‌های مختلف هنرهای تجسمی، موسیقی و هنرهای نمایشی، شنبه ۲۸ آذرماه در تالار وحدت برگزار می‌شود.",
-      "source": "خبرآنلاین",
-      "url": "https://www.khabaronline.ir/news/2316115/%D8%B3%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D9%86-%D8%A2%DB%8C%DB%8C%D9%86-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%DA%86%D9%87%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%D8%B4%D8%A7%D8%AE%D8%B5-%D9%88-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D9%88-%D9%87%D9%86%D8%B1-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1",
-      "publishedAt": "2026-12-18T06:30:00.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "d9c61b42bd57",
-      "title": "لغزندگی جاده‌ها و ریزش برف در محورهای کوهستانی",
-      "summary": "رئیس پلیس راه استان گیلان، با صدور هشدار رسمی به هموطنان، از شرایط جوی نامساعد در جاده‌های استان خبر داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159845/%D9%84%D8%BA%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%AC%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D9%88-%D8%B1%DB%8C%D8%B2%D8%B4-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86%DB%8C",
-      "publishedAt": "2026-12-18T05:10:13.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "8586ee7d6cbb",
-      "title": "سردار بهرامی: امنیت و اقتدار امروز کشور مرهون خون شهداست",
-      "summary": "معاون تبلیغات و روابط عمومی سازمان عقیدتی سیاسی فراجا با تاکید بر ضرورت زنده نگه‌ داشتن یاد و سیره شهدا گفت: امنیت، عزت و اقتدار امروز ایران اسلامی مرهون ایثار و فداکاری شهدایی است که با آگاهی و ایمان، جان خود را در راه دفاع از کشور و مردم فدا کردند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159752/%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A8%D9%87%D8%B1%D8%A7%D9%85%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%88-%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D9%85%D8%B1%D9%87%D9%88%D9%86-%D8%AE%D9%88%D9%86-%D8%B4%D9%87%D8%AF%D8%A7%D8%B3%D8%AA",
-      "publishedAt": "2026-12-17T16:02:52.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "0eae0024a1b3",
-      "title": "آتش‌سوزی واحد مسکونی در رشت یک کشته و ۲ مصدوم بر جای گذاشت",
-      "summary": "وقوع آتش‌سوزی در یک واحد مسکونی در خیابان جوان رشت، جان یک مرد ۷۵ ساله را گرفت و ۲ نفر دیگر را مصدوم کرد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159744/%D8%A2%D8%AA%D8%B4%E2%80%8C%D8%B3%D9%88%D8%B2%DB%8C-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA-%DB%8C%DA%A9-%DA%A9%D8%B4%D8%AA%D9%87-%D9%88-%DB%B2-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%A8%D8%B1-%D8%AC%D8%A7%DB%8C-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
-      "publishedAt": "2026-12-17T15:29:57.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "c31d187a751a",
-      "title": "تشریح رونداحداث حسینیه سیدالشهدا (ع) گیلانی‌ها در کربلای معلی",
-      "summary": "مسئول اجرایی موکب خدام‌الحسین (ع) رشت از ساخت حسینیه بزرگ سیدالشهدا (ع) گیلانی‌ها در کربلای معلی خبر داد و گفت: طرح اولیه شامل احداث ساختمانی با سازه اسکلت فلزی در ۱۰ طبقه است، ظرفیت زیربنایی پروژه به حدود ۱۲۰۰ مترمربع می‌رسد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159695/%D8%AA%D8%B4%D8%B1%DB%8C%D8%AD-%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB-%D8%AD%D8%B3%DB%8C%D9%86%DB%8C%D9%87-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7-%D8%B9-%DA%AF%DB%8C%D9%84%D8%A7%D9%86%DB%8C%E2%80%8C%D9%87%D8%A7-%D8%AF%D8%B1-%DA%A9%D8%B1%D8%A8%D9%84%D8%A7%DB%8C-%D9%85%D8%B9%D9%84%DB%8C",
-      "publishedAt": "2026-12-17T13:11:26.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "653cb13098ce",
-      "title": "لیله الرغائب ، شب آرزوها/ از برپایی محافل در مساجد تا توزیع نذری",
-      "summary": "امروز اولین پنج شنبه و (شب جمعه) ماه مبارک رجب شب لیله الرغائب یا شب آرزوها است، در این شب عموم مردم گیلان با برگزاری آئین توزیع نذری و همچنین باحضور در مساجد و گلزار شهدا به دعا و نیایش می پردازند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159702/%D9%84%DB%8C%D9%84%D9%87-%D8%A7%D9%84%D8%B1%D8%BA%D8%A7%D8%A6%D8%A8-%D8%B4%D8%A8-%D8%A2%D8%B1%D8%B2%D9%88%D9%87%D8%A7-%D8%A7%D8%B2-%D8%A8%D8%B1%D9%BE%D8%A7%DB%8C%DB%8C-%D9%85%D8%AD%D8%A7%D9%81%D9%84-%D8%AF%D8%B1-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D8%AA%D8%A7-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D9%86%D8%B0%D8%B1%DB%8C",
-      "publishedAt": "2026-12-17T13:10:08.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "76cec6eda112",
-      "title": "آخرین وضعیت جوی و ترافیکی راه های مواصلاتی گیلان",
-      "summary": "بارش برف در برخی از محورهای کوهستانی گیلان به ۲۰تا ۴۰سانتی متر رسیده طبق گزارش دریافتی همه محورهای مواصلاتی این استان باز است.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159685/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AC%D9%88%DB%8C-%D9%88-%D8%AA%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%B1%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A7%D8%AA%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
-      "publishedAt": "2026-12-17T11:57:59.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "3621ac7ce4ab",
-      "title": "بارش برف در ارتفاعات گیلان؛ تردد در تمامی محور‌های استان برقرار است",
-      "summary": "سرپرست اداره کل راهداری گیلان از بارش خفیف برف در محور‌های کوهستانی و ارتفاعات استان خبر داد و گفت: تردد در تمامی محور‌های استان برقرار است.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159614/%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AA%D8%B1%D8%AF%D8%AF-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AD%D9%88%D8%B1%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA",
-      "publishedAt": "2026-12-17T08:08:00.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "640827b4291a",
-      "title": "ثبت بیش از ۲ هزار حیوان‌گزیدگی در انزلی؛ بخش قابل توجه موارد مربوط به حیوانات خانگی است",
-      "summary": "فرماندار بندر انزلی در نشست ساماندهی سگ‌های آزادزی گفت: امسال بیش از ۲ هزار و ۳۰۰ مورد حیوان‌گزیدگی در این شهرستان ثبت شده است.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159547/%D8%AB%D8%A8%D8%AA-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B2-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AD%DB%8C%D9%88%D8%A7%D9%86%E2%80%8C%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C-%D8%A8%D8%AE%D8%B4-%D9%82%D8%A7%D8%A8%D9%84-%D8%AA%D9%88%D8%AC%D9%87-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%B1%D8%A8%D9%88%D8%B7-%D8%A8%D9%87-%D8%AD%DB%8C%D9%88%D8%A7%D9%86%D8%A7%D8%AA-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D8%A7%D8%B3%D8%AA",
-      "publishedAt": "2026-12-17T05:29:00.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "0183d2271ab3",
-      "title": "وقوع رانش زمین در روستای تطف شهرستان صومعه‌سرا",
-      "summary": "مدیرکل مدیریت بحران گیلان در پی وقوع رانش زمین در روستای تطف صومعه‌سرا از محل وقوع حادثه بازدید و آخرین وضعیت منطقه را مورد بررسی قرار داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159533/%D9%88%D9%82%D9%88%D8%B9-%D8%B1%D8%A7%D9%86%D8%B4-%D8%B2%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%D8%AA%D8%B7%D9%81-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B5%D9%88%D9%85%D8%B9%D9%87%E2%80%8C%D8%B3%D8%B1%D8%A7",
-      "publishedAt": "2026-12-17T04:42:43.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "44373a14603f",
-      "title": "در همایش علمی تاریخ مطبوعات محلی گیلان چه گذشت؟",
-      "summary": "همایش علمی تاریخ مطبوعات محلی گیلان با هدف بازخوانی پیشینه مطبوعات استان و معرفی پژوهش‌های برگزیده در منطقه آزاد انزلی برگزار شد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159525/%D8%AF%D8%B1-%D9%87%D9%85%D8%A7%DB%8C%D8%B4-%D8%B9%D9%84%D9%85%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA-%D9%85%D8%AD%D9%84%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%DA%86%D9%87-%DA%AF%D8%B0%D8%B4%D8%AA",
-      "publishedAt": "2026-12-17T04:16:12.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "c72cbe23c1da",
-      "title": "کشف یک پیکر مجهول‌الهویه در ساحل بندر کیاشهر",
-      "summary": "مدیرکل مدیریت بحران گیلان از کشف یک پیکر مجهول‌الهویه در محدوده سواحل بندر کیاشهر و احتمال ارتباط آن با کشتی مروارید دریا خبر داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159523/%DA%A9%D8%B4%D9%81-%DB%8C%DA%A9-%D9%BE%DB%8C%DA%A9%D8%B1-%D9%85%D8%AC%D9%87%D9%88%D9%84%E2%80%8C%D8%A7%D9%84%D9%87%D9%88%DB%8C%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D8%AD%D9%84-%D8%A8%D9%86%D8%AF%D8%B1-%DA%A9%DB%8C%D8%A7%D8%B4%D9%87%D8%B1",
-      "publishedAt": "2026-12-17T03:49:25.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "51e98328cf1b",
-      "title": "رسانه‌ها، چراغ‌های روشن در تاریکی هستند",
-      "summary": "استاندار در همایش تاریخ مطبوعات گیلان، رسانه‌ها را همچون چراغ‌هایی روشن در تاریکی دانست و گفت: هرچه تعداد آنها بیشتر شود، تاریکی کمتر خواهد شد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159477/%D8%B1%D8%B3%D8%A7%D9%86%D9%87%E2%80%8C%D9%87%D8%A7-%DA%86%D8%B1%D8%A7%D8%BA%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B4%D9%86-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%B1%DB%8C%DA%A9%DB%8C-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
-      "publishedAt": "2026-12-16T17:58:21.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "6f5dad02b3fe",
-      "title": "کشف گازوئیل قاچاق از ۳ دستگاه تریلی ترانزیت در آستارا ‌",
-      "summary": "فرمانده انتظامی آستارا از کشف ۲ هزار و ۵۰۵ لیتر گازوئیل قاچاق از ۳ دستگاه تریلی ترانزیت در این شهرستان خبر داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159436/%DA%A9%D8%B4%D9%81-%DA%AF%D8%A7%D8%B2%D9%88%D8%A6%DB%8C%D9%84-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%A7%D8%B2-%DB%B3-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%AA%D8%B1%DB%8C%D9%84%DB%8C-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7-%E2%80%8C",
-      "publishedAt": "2026-12-16T15:53:06.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "2067aeba452a",
-      "title": "گیلان، از قطب‌های اثرگذار فوتبال ساحلی کشور",
-      "summary": "رئیس کمیته فوتبال ساحلی کشور گفت: گیلان به واسطه برخورداری از نوار ساحلی و استعداد‌های ورزشی، از مناطق اثرگذار در توسعه این ورزش است.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159407/%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%B7%D8%A8%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%AB%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
-      "publishedAt": "2026-12-16T14:27:47.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "c4f60223fbb1",
-      "title": "عامل مرتبط با شبکه‌های معاند در شفت دستگیر شد",
-      "summary": "مأموران پلیس امنیت عمومی با رصد فعالیت‌های مجازی و انجام اقدامات پلیسی، فردی مرتبط با شبکه‌های معاند را در شفت شناسایی و دستگیر کردند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159399/%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A8%D8%A7-%D8%B4%D8%A8%DA%A9%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%85%D8%B9%D8%A7%D9%86%D8%AF-%D8%AF%D8%B1-%D8%B4%D9%81%D8%AA-%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1-%D8%B4%D8%AF",
-      "publishedAt": "2026-12-16T14:02:21.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "8b5df985aa02",
-      "title": "برگزاری آیین افتتاح زیست بوم هوش مصنوعی در رشت",
-      "summary": "آیین افتتاحیه رویداد هوش مصنوعی «موج» (زیست‌بوم بچه‌های فناور میرزا) امروز در سالن اجتماعات کتابخانه مرکزی رشت برگزار شد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159362/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A2%DB%8C%DB%8C%D9%86-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B2%DB%8C%D8%B3%D8%AA-%D8%A8%D9%88%D9%85-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA",
-      "publishedAt": "2026-12-16T12:08:51.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "c746ab677731",
-      "title": "قطع گاز سکونتگاه‌های غیردائم در گیلان",
-      "summary": "مدیرعامل شرکت گاز گیلان از قطع گاز هزار و ۹۸۹ سکونتگاه غیردائم و باغ‌ویلا‌های خالی از سکنه برای حفظ پایداری شبکه گاز خبر داد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159219/%D9%82%D8%B7%D8%B9-%DA%AF%D8%A7%D8%B2-%D8%B3%DA%A9%D9%88%D9%86%D8%AA%DA%AF%D8%A7%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AF%D8%A7%D8%A6%D9%85-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
-      "publishedAt": "2026-12-16T07:26:43.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "edbe439531e5",
-      "title": "زائران حج تمتع هنگام پرداخت هزینه سفر موارد ایمنی را رعایت کنند",
-      "summary": "حج و زیارت گیلان با توجه به احتمال کلاهبرداری در فضای مجازی و تماس‌های تلفنی بر رعایت موارد ایمنی زائران هنگام پرداخت هزینه سفر تأکید کرد.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159202/%D8%B2%D8%A7%D8%A6%D8%B1%D8%A7%D9%86-%D8%AD%D8%AC-%D8%AA%D9%85%D8%AA%D8%B9-%D9%87%D9%86%DA%AF%D8%A7%D9%85-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B3%D9%81%D8%B1-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-%D8%B1%D8%A7-%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA-%DA%A9%D9%86%D9%86%D8%AF",
-      "publishedAt": "2026-12-16T06:55:00.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "03560d3b3835",
-      "title": "واکسیناسیون حدود ۴۹ هزار سگ و دام سنگین علیه هاری در گیلان",
-      "summary": "بنا بر اعلام اداره کل دامپزشکی گیلان، طی ۸ ماهه امسال ۴۸ هزار و ۹۲۳ سگ و دام سنگین در این استان علیه بیماری هاری واکسینه شدند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159186/%D9%88%D8%A7%DA%A9%D8%B3%DB%8C%D9%86%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D8%AD%D8%AF%D9%88%D8%AF-%DB%B4%DB%B9-%D9%87%D8%B2%D8%A7%D8%B1-%D8%B3%DA%AF-%D9%88-%D8%AF%D8%A7%D9%85-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%B9%D9%84%DB%8C%D9%87-%D9%87%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86",
-      "publishedAt": "2026-12-16T06:26:22.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
-    },
-    {
-      "id": "6884a749b9e7",
-      "title": "ثبت حضور ۲ گونه قوی مهاجر در تالاب‌ها و آب‌بندان‌های گیلان + فیلم و تصاویر",
-      "summary": "قو‌های فریادکش در جریان مهاجرت زمستانی خود، در شالیزار‌های اطراف تالاب امیرکلایه لاهیجان و قو‌های گنگ در آب‌بندان‌های املش فرود آمدند.",
-      "source": "باشگاه خبرنگاران جوان · گیلان",
-      "url": "https://www.yjc.ir/fa/news/9159169/%D8%AB%D8%A8%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1-%DB%B2-%DA%AF%D9%88%D9%86%D9%87-%D9%82%D9%88%DB%8C-%D9%85%D9%87%D8%A7%D8%AC%D8%B1-%D8%AF%D8%B1-%D8%AA%D8%A7%D9%84%D8%A7%D8%A8%E2%80%8C%D9%87%D8%A7-%D9%88-%D8%A2%D8%A8%E2%80%8C%D8%A8%D9%86%D8%AF%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%88-%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1",
-      "publishedAt": "2026-12-16T05:44:01.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
+      "id": "c296fb3a52a5",
+      "title": "«من همنشین کسی هستم که با من همنشین شود»؛ پیام ویژه خداوند در ماه رجب",
+      "summary": "ماه رجب فقط فرصتی برای انجام اعمال عبادی نیست؛ دعوتی آسمانی برای تجربه انس با خداوند و رسیدن به آرامشی عمیق در سایه یاد پروردگار است. آیت‌الله سید محمدمهدی میرباقری با اشاره به روایتی از کتاب «اقبال‌الاعمال»، از ندای فرشته‌ای در آسمان هفتم می‌گوید که هر شب ماه رجب، بندگان را به ذکر و اطاعت خداوند فرامی‌خواند؛ ندایی که با وعده‌ای شگفت‌انگیز همراه است: «من همنشین کسی هستم که با من همنشین شود.»",
+      "source": "بدون منبع",
+      "url": "https://www.khabaronline.ir/news/2316082/%D9%85%D9%86-%D9%87%D9%85%D9%86%D8%B4%DB%8C%D9%86-%DA%A9%D8%B3%DB%8C-%D9%87%D8%B3%D8%AA%D9%85-%DA%A9%D9%87-%D8%A8%D8%A7-%D9%85%D9%86-%D9%87%D9%85%D9%86%D8%B4%DB%8C%D9%86-%D8%B4%D9%88%D8%AF-%D9%BE%DB%8C%D8%A7%D9%85-%D9%88%DB%8C%DA%98%D9%87-%D8%AE%D8%AF%D8%A7%D9%88%D9%86%D8%AF-%D8%AF%D8%B1",
+      "publishedAt": "2026-12-18T13:06:00.000Z",
+      "fetchedAt": "2026-12-18T14:33:27.649Z"
     },
     {
       "id": "a5c6563f039f",
@@ -204,7 +24,25 @@
       "source": "ایرنا",
       "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "fetchedAt": "2026-12-18T07:35:02.922Z"
+      "fetchedAt": "2026-12-18T14:33:27.649Z"
+    },
+    {
+      "id": "0d47ade43eac",
+      "title": "fars — درخواست بازنگری در نحوه برگزاری امتحانات در استان گیلان",
+      "summary": "fars | درخواست بازنگری در نحوه برگزاری امتحانات در استان گیلان &nbsp;&nbsp; خبرگزاری فارس",
+      "source": "خبرگزاری فارس",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVHN0M081bFJCNWVvakJMeHI2aUFabWlGMXFNOG54QnBYQVRablUxWTJKcXRKQ0lqVEVRRUVzaHloUXVRTXZQNTlMd3VOMWFoWDAwRjdhb2RsRW43ZFd6V0tGX3BlMktvQ2M4VUFXblo?oc=5",
+      "publishedAt": "2026-05-21T17:23:02.000Z",
+      "fetchedAt": "2026-12-18T14:33:27.649Z"
+    },
+    {
+      "id": "353ffab9affd",
+      "title": "fars — «سردار ملکی» فرمانده انتظامی گیلان شد",
+      "summary": "fars | «سردار ملکی» فرمانده انتظامی گیلان شد &nbsp;&nbsp; Fars News Agency",
+      "source": "Fars News Agency",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2VJbFNTVlR4b2FEaGlCNVVrN01CX1NNS084MzhLTHQ2eklNRWFJY1hBM0U3bGt4cHY4emdPQm1EQ3pVVnI1V1VJSkx4MEdRVlRoaXFLVUhOYnRaUzhQWjNpSXc2ejZXc0FqVkl0T3l0RnFwS2NwTnY2eUUwVmFxVDdKMjNHaW5wWWd0WldwUDFZMkdkaFFRaHBZWVMzVFV5a0E0LTNrNS1vMEFoLU9BNTFpT3FKSWpCN2doQVRfN215QTVGWGF2NmtZMDIzX29nY2E3YW11OXVWYm54TjAyMHVoamZ0SGdodDVlWEtYbllDdUhYem5YRVctdHo1SzJzbEhpNnp2MXNVaTF1QV9Nd2NiUDN0YXNxeDN0dHhVaG1fdVpWVmlIekR6WUw0V2Jqejc1QkpOYjZaRHhhWko1bU1MNFdsanlKYVlPMXBwY2U2Tnc?oc=5",
+      "publishedAt": "2026-05-20T00:42:36.000Z",
+      "fetchedAt": "2026-12-18T14:33:27.649Z"
     }
   ]
 }
