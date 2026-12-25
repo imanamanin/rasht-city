@@ -1,25 +1,40 @@
 {
-  "updatedAt": "2026-12-25T02:01:14.096Z",
+  "updatedAt": "2026-12-25T09:43:47.020Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
   "errors": [
     {
       "feed": "yjc-gilan",
       "error": "fetch failed"
-    },
-    {
-      "feed": "google-site-mehr",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=site:mehrnews.com+%DA%AF%DB%8C%D9%84%D8%A7%D9%86%20OR%20%D8%B1%D8%B4%D8%AA&hl=fa&gl=IR&ceid=IR:fa"
-    },
-    {
-      "feed": "google-site-irna",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=site:irna.ir+%DA%AF%DB%8C%D9%84%D8%A7%D9%86%20OR%20%D8%B1%D8%B4%D8%AA&hl=fa&gl=IR&ceid=IR:fa"
-    },
-    {
-      "feed": "google-site-isna",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=site:isna.ir+%DA%AF%DB%8C%D9%84%D8%A7%D9%86%20OR%20%D8%B1%D8%B4%D8%AA&hl=fa&gl=IR&ceid=IR:fa"
     }
   ],
   "items": [
+    {
+      "id": "c79260e236e0",
+      "title": "آغاز مسابقات ملی مهارت در البرز، رقابت ۱۳۸ نفر در ۲۹ رشته",
+      "summary": "مرحله استانی بیست‌وسومین دوره مسابقات ملی مهارت از پنجم تا هشتم دی‌ماه ۱۴۰۵ در استان البرز برگزار می‌شود و ۱۳۸ رقابت‌کننده برتر در ۲۹ رشته مهارتی با یکدیگر به رقابت می‌پردازند.",
+      "source": "بدون منبع",
+      "url": "https://www.khabaronline.ir/news/2318866/%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%D9%87%D8%A7%D8%B1%D8%AA-%D8%AF%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%DB%B1%DB%B3%DB%B8-%D9%86%D9%81%D8%B1-%D8%AF%D8%B1-%DB%B2%DB%B9-%D8%B1%D8%B4%D8%AA%D9%87",
+      "publishedAt": "2026-12-25T09:01:55.000Z",
+      "fetchedAt": "2026-12-25T09:43:47.020Z"
+    },
+    {
+      "id": "d3f58a48dc9c",
+      "title": "تصادف مرگبار در لاهیجان؛ راننده بر اثر شدت برخورد جان باخت + فیلم",
+      "summary": "در پی برخورد شدید یک دستگاه خودرو با بلوار در لاهیجان، خودرو از وسط دو نیم شد و راننده جان خود را از دست داد. منبع: خبرفوری",
+      "source": "بدون منبع",
+      "url": "https://www.khabaronline.ir/news/2318816/%D8%AA%D8%B5%D8%A7%D8%AF%D9%81-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%84%D8%A7%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D8%B1%D8%A7%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%B1-%D8%A7%D8%AB%D8%B1-%D8%B4%D8%AF%D8%AA-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF-%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA",
+      "publishedAt": "2026-12-25T08:30:00.000Z",
+      "fetchedAt": "2026-12-25T09:43:47.020Z"
+    },
+    {
+      "id": "a5c6563f039f",
+      "title": "«سرزمین فرشته‌ها» و «غذای نیمروز» در فهرست فیلم‌های دارای شرایط اسکار ۲۰۲۷",
+      "summary": "«سرزمین فرشته‌ها» و «غذای نیمروز» در فهرست فیلم‌های دارای شرایط اسکار ۲۰۲۷ &nbsp;&nbsp; ایرنا",
+      "source": "ایرنا",
+      "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "fetchedAt": "2026-12-25T09:43:47.020Z"
+    },
     {
       "id": "0d47ade43eac",
       "title": "fars — درخواست بازنگری در نحوه برگزاری امتحانات در استان گیلان",
@@ -27,7 +42,7 @@
       "source": "Fars News Agency",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVHN0M081bFJCNWVvakJMeHI2aUFabWlGMXFNOG54QnBYQVRablUxWTJKcXRKQ0lqVEVRRUVzaHloUXVRTXZQNTlMd3VOMWFoWDAwRjdhb2RsRW43ZFd6V0tGX3BlMktvQ2M4VUFXblo?oc=5",
       "publishedAt": "2026-05-21T17:23:02.000Z",
-      "fetchedAt": "2026-12-25T02:01:14.096Z"
+      "fetchedAt": "2026-12-25T09:43:47.020Z"
     }
   ]
 }
