@@ -1,13 +1,9 @@
 {
-  "updatedAt": "2027-01-02T04:18:21.083Z",
+  "updatedAt": "2027-01-02T11:52:30.085Z",
   "sourceNote": "Aggregated from public RSS (Google News + available agency feeds). Summaries come from feed descriptions; open the source for the full article.",
   "errors": [
     {
       "feed": "yjc-gilan",
-      "error": "fetch failed"
-    },
-    {
-      "feed": "khabaronline",
       "error": "fetch failed"
     }
   ],
@@ -15,11 +11,11 @@
     {
       "id": "54168d5cf993",
       "title": "fars — یک کشتی فله‌بر در انزلی غرق شد",
-      "summary": "fars | یک کشتی فله‌بر در انزلی غرق شد &nbsp;&nbsp; خبرگزاری فارس",
-      "source": "خبرگزاری فارس",
+      "summary": "fars | یک کشتی فله‌بر در انزلی غرق شد &nbsp;&nbsp; Fars",
+      "source": "Fars",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZy1PTkk0MDNMbExyYmJRNmNkTmNjYmpFSDhUSWN0a1UwVDZJcjMxU2VIMVVVZTB3eVNST2t3VVlYeUxtR3l6djZLamF3OUlCMGpqS1VXcTRYcTJObUZrNHdVS2owV0tva2dqSkdJVm1jNTZGcERRY280VE9kVWxFM2RLeEFxVWpkSFZtay1BT2RQNUxrSXNFcFBYMUkxR0QwV01pTHpHUFJROTliOE40Z0pUaDE5cHVJdlVUR2FubGdqWlJzUWRrSHF6czRvU1o4dVk0QmFVSVh0Zjl2aDh6WjFsNjFndzBBd0JIUUpXTXNwem1OMU9GSzFucHhSU2I3bTZNdTB3WHRMLWpNVjh3R3pJNXlNTXd3NjVTMF9B?oc=5",
       "publishedAt": "2026-12-02T15:46:39.000Z",
-      "fetchedAt": "2027-01-02T04:18:21.083Z"
+      "fetchedAt": "2027-01-02T11:52:30.085Z"
     },
     {
       "id": "a5c6563f039f",
@@ -28,7 +24,7 @@
       "source": "ایرنا",
       "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaEFKOFdoWF9wS2JtMGpLQTU4bnZsSzJDX2NFSFZNMF9RTjNVQUVHSEdfYndqUUJZVlNnbjE0QUxBamRVX1ZqMFhtNHhhSFQ0NFhVTXlrVEZkVlVDbGFyWjdkelU1aTU2OC1tZHZRUTlrQ1NhWEg3c05XbEFObW9rSkc2dEs4QkRKTk1uU1lCS2RfVGxEOEZNSVFPMHMtQ2FteDlueEYzbVlCSUV4RjdIWTVfOW5fcjBXejZaVS1LektFWGl1WU9oeEhHREhnYk1aYVlYQlRmZnkwSWt0UlMzRGdkMGU5Znl6WlBZWVRzbVVSSmFxdk5oUUdBQVZVZ1lOX2x1NS1jaWpjZzlVUHpyYm5WVXBrTVlsS25nZ2V4aWdiRUNsQTRJb1NKTzBNajVrcUU0V1VsYjhDajFIeUV4aHRRTTRpVi0tN3BNRTFQUldpN0FMWmFQckp4YlNiMmU5a01KdlV5TGlPSTFJeTBpbnVfYmRyWjVjREFiR3VnRmN2SnF0d0FoOEVDZHZRcktLRFZ1aFlabzM0V0RrUThSTUM0TlN2dWh6SFBxSnItVEFEUEtQZ0lqRHhqVG4tcFhRbXJ6ZWppZXRzd1BXQWJlUjlIZ1psSnA30gFIQVVfeXFMTkFDZmlwOGFpZENkcG9FanBWYWxXMWxBVDdQckVzQjRXUXBQWVMtNnh1UTVvcGxVVXVCYmtva0dsM2FhbkpyR01N?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "fetchedAt": "2027-01-02T04:18:21.083Z"
+      "fetchedAt": "2027-01-02T11:52:30.085Z"
     }
   ]
 }
